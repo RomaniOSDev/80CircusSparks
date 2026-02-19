@@ -3,33 +3,57 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 77;
+	objectVersion = 60;
 	objects = {
+
+/* Begin PBXBuildFile section */
+		748B87992F478EE1003107D8 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 748B878F2F478EE1003107D8 /* Assets.xcassets */; };
+		748B879B2F478EE1003107D8 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 748B87932F478EE1003107D8 /* LaunchScreen.storyboard */; };
+		748B879C2F478EE1003107D8 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 748B87952F478EE1003107D8 /* Main.storyboard */; };
+		748B879D2F478EE1003107D8 /* GameMeta.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B877E2F478EE1003107D8 /* GameMeta.swift */; };
+		748B879E2F478EE1003107D8 /* Spark.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B877F2F478EE1003107D8 /* Spark.swift */; };
+		748B879F2F478EE1003107D8 /* Colors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B87812F478EE1003107D8 /* Colors.swift */; };
+		748B87A02F478EE1003107D8 /* CampaignViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B87832F478EE1003107D8 /* CampaignViewModel.swift */; };
+		748B87A12F478EE1003107D8 /* GameViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B87842F478EE1003107D8 /* GameViewModel.swift */; };
+		748B87A22F478EE1003107D8 /* ProgressionViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B87852F478EE1003107D8 /* ProgressionViewModel.swift */; };
+		748B87A32F478EE1003107D8 /* CampaignView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B87872F478EE1003107D8 /* CampaignView.swift */; };
+		748B87A42F478EE1003107D8 /* GameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B87882F478EE1003107D8 /* GameView.swift */; };
+		748B87A52F478EE1003107D8 /* MenuComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B87892F478EE1003107D8 /* MenuComponents.swift */; };
+		748B87A62F478EE1003107D8 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B878A2F478EE1003107D8 /* OnboardingView.swift */; };
+		748B87A72F478EE1003107D8 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B878B2F478EE1003107D8 /* SettingsView.swift */; };
+		748B87A82F478EE1003107D8 /* UpgradesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B878C2F478EE1003107D8 /* UpgradesView.swift */; };
+		748B87A92F478EE1003107D8 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B878E2F478EE1003107D8 /* AppDelegate.swift */; };
+		748B87AA2F478EE1003107D8 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B87902F478EE1003107D8 /* ContentView.swift */; };
+		748B87AB2F478EE1003107D8 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B87962F478EE1003107D8 /* SceneDelegate.swift */; };
+		748B87AC2F478EE1003107D8 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748B87972F478EE1003107D8 /* ViewController.swift */; };
+/* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		74587E912F34978C00356770 /* 80CircusSparks.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = 80CircusSparks.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		748B877E2F478EE1003107D8 /* GameMeta.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameMeta.swift; sourceTree = "<group>"; };
+		748B877F2F478EE1003107D8 /* Spark.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Spark.swift; sourceTree = "<group>"; };
+		748B87812F478EE1003107D8 /* Colors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Colors.swift; sourceTree = "<group>"; };
+		748B87832F478EE1003107D8 /* CampaignViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CampaignViewModel.swift; sourceTree = "<group>"; };
+		748B87842F478EE1003107D8 /* GameViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameViewModel.swift; sourceTree = "<group>"; };
+		748B87852F478EE1003107D8 /* ProgressionViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressionViewModel.swift; sourceTree = "<group>"; };
+		748B87872F478EE1003107D8 /* CampaignView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CampaignView.swift; sourceTree = "<group>"; };
+		748B87882F478EE1003107D8 /* GameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameView.swift; sourceTree = "<group>"; };
+		748B87892F478EE1003107D8 /* MenuComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuComponents.swift; sourceTree = "<group>"; };
+		748B878A2F478EE1003107D8 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		748B878B2F478EE1003107D8 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		748B878C2F478EE1003107D8 /* UpgradesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UpgradesView.swift; sourceTree = "<group>"; };
+		748B878E2F478EE1003107D8 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		748B878F2F478EE1003107D8 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		748B87902F478EE1003107D8 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		748B87912F478EE1003107D8 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		748B87922F478EE1003107D8 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		748B87942F478EE1003107D8 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		748B87962F478EE1003107D8 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		748B87972F478EE1003107D8 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		9A100770D836D71C11F4311A /* Pods-80CircusSparks.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-80CircusSparks.release.xcconfig"; path = "Target Support Files/Pods-80CircusSparks/Pods-80CircusSparks.release.xcconfig"; sourceTree = "<group>"; };
+		BC8AB400686CA248620CF8EB /* Pods_80CircusSparks.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_80CircusSparks.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		E645D9E57521251FDFA59D92 /* Pods-80CircusSparks.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-80CircusSparks.debug.xcconfig"; path = "Target Support Files/Pods-80CircusSparks/Pods-80CircusSparks.debug.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		74587EA32F34978E00356770 /* Exceptions for "80CircusSparks" folder in "80CircusSparks" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 74587E902F34978C00356770 /* 80CircusSparks */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		74587E932F34978C00356770 /* 80CircusSparks */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				74587EA32F34978E00356770 /* Exceptions for "80CircusSparks" folder in "80CircusSparks" target */,
-			);
-			path = 80CircusSparks;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		74587E8E2F34978C00356770 /* Frameworks */ = {
@@ -42,11 +66,30 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		4614D8D3DED8C25C37D889BA /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				E645D9E57521251FDFA59D92 /* Pods-80CircusSparks.debug.xcconfig */,
+				9A100770D836D71C11F4311A /* Pods-80CircusSparks.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		5428D2F0BB02BABD0E23B00B /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				BC8AB400686CA248620CF8EB /* Pods_80CircusSparks.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		74587E882F34978C00356770 = {
 			isa = PBXGroup;
 			children = (
-				74587E932F34978C00356770 /* 80CircusSparks */,
+				748B87982F478EE1003107D8 /* 80CircusSparks */,
 				74587E922F34978C00356770 /* Products */,
+				4614D8D3DED8C25C37D889BA /* Pods */,
+				5428D2F0BB02BABD0E23B00B /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -58,6 +101,65 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		748B87802F478EE1003107D8 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				748B877E2F478EE1003107D8 /* GameMeta.swift */,
+				748B877F2F478EE1003107D8 /* Spark.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		748B87822F478EE1003107D8 /* Support */ = {
+			isa = PBXGroup;
+			children = (
+				748B87812F478EE1003107D8 /* Colors.swift */,
+			);
+			path = Support;
+			sourceTree = "<group>";
+		};
+		748B87862F478EE1003107D8 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				748B87832F478EE1003107D8 /* CampaignViewModel.swift */,
+				748B87842F478EE1003107D8 /* GameViewModel.swift */,
+				748B87852F478EE1003107D8 /* ProgressionViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		748B878D2F478EE1003107D8 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				748B87872F478EE1003107D8 /* CampaignView.swift */,
+				748B87882F478EE1003107D8 /* GameView.swift */,
+				748B87892F478EE1003107D8 /* MenuComponents.swift */,
+				748B878A2F478EE1003107D8 /* OnboardingView.swift */,
+				748B878B2F478EE1003107D8 /* SettingsView.swift */,
+				748B878C2F478EE1003107D8 /* UpgradesView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		748B87982F478EE1003107D8 /* 80CircusSparks */ = {
+			isa = PBXGroup;
+			children = (
+				748B87802F478EE1003107D8 /* Models */,
+				748B87822F478EE1003107D8 /* Support */,
+				748B87862F478EE1003107D8 /* ViewModels */,
+				748B878D2F478EE1003107D8 /* Views */,
+				748B878E2F478EE1003107D8 /* AppDelegate.swift */,
+				748B878F2F478EE1003107D8 /* Assets.xcassets */,
+				748B87902F478EE1003107D8 /* ContentView.swift */,
+				748B87912F478EE1003107D8 /* Info.plist */,
+				748B87932F478EE1003107D8 /* LaunchScreen.storyboard */,
+				748B87952F478EE1003107D8 /* Main.storyboard */,
+				748B87962F478EE1003107D8 /* SceneDelegate.swift */,
+				748B87972F478EE1003107D8 /* ViewController.swift */,
+			);
+			path = 80CircusSparks;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -65,6 +167,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 74587EA42F34978E00356770 /* Build configuration list for PBXNativeTarget "80CircusSparks" */;
 			buildPhases = (
+				72D1373C69BF6C96E4C6F9F3 /* [CP] Check Pods Manifest.lock */,
 				74587E8D2F34978C00356770 /* Sources */,
 				74587E8E2F34978C00356770 /* Frameworks */,
 				74587E8F2F34978C00356770 /* Resources */,
@@ -73,12 +176,7 @@
 			);
 			dependencies = (
 			);
-			fileSystemSynchronizedGroups = (
-				74587E932F34978C00356770 /* 80CircusSparks */,
-			);
 			name = 80CircusSparks;
-			packageProductDependencies = (
-			);
 			productName = 80CircusSparks;
 			productReference = 74587E912F34978C00356770 /* 80CircusSparks.app */;
 			productType = "com.apple.product-type.application";
@@ -99,6 +197,7 @@
 				};
 			};
 			buildConfigurationList = 74587E8C2F34978C00356770 /* Build configuration list for PBXProject "80CircusSparks" */;
+			compatibilityVersion = "Xcode 15.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -106,8 +205,6 @@
 				Base,
 			);
 			mainGroup = 74587E882F34978C00356770;
-			minimizedProjectReferenceProxies = 1;
-			preferredProjectObjectVersion = 77;
 			productRefGroup = 74587E922F34978C00356770 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -122,24 +219,88 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				748B87992F478EE1003107D8 /* Assets.xcassets in Resources */,
+				748B879B2F478EE1003107D8 /* LaunchScreen.storyboard in Resources */,
+				748B879C2F478EE1003107D8 /* Main.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		72D1373C69BF6C96E4C6F9F3 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-80CircusSparks-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		74587E8D2F34978C00356770 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				748B879D2F478EE1003107D8 /* GameMeta.swift in Sources */,
+				748B879E2F478EE1003107D8 /* Spark.swift in Sources */,
+				748B879F2F478EE1003107D8 /* Colors.swift in Sources */,
+				748B87A02F478EE1003107D8 /* CampaignViewModel.swift in Sources */,
+				748B87A12F478EE1003107D8 /* GameViewModel.swift in Sources */,
+				748B87A22F478EE1003107D8 /* ProgressionViewModel.swift in Sources */,
+				748B87A32F478EE1003107D8 /* CampaignView.swift in Sources */,
+				748B87A42F478EE1003107D8 /* GameView.swift in Sources */,
+				748B87A52F478EE1003107D8 /* MenuComponents.swift in Sources */,
+				748B87A62F478EE1003107D8 /* OnboardingView.swift in Sources */,
+				748B87A72F478EE1003107D8 /* SettingsView.swift in Sources */,
+				748B87A82F478EE1003107D8 /* UpgradesView.swift in Sources */,
+				748B87A92F478EE1003107D8 /* AppDelegate.swift in Sources */,
+				748B87AA2F478EE1003107D8 /* ContentView.swift in Sources */,
+				748B87AB2F478EE1003107D8 /* SceneDelegate.swift in Sources */,
+				748B87AC2F478EE1003107D8 /* ViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXVariantGroup section */
+		748B87932F478EE1003107D8 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				748B87922F478EE1003107D8 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		748B87952F478EE1003107D8 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				748B87942F478EE1003107D8 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
 /* Begin XCBuildConfiguration section */
 		74587EA52F34978E00356770 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = E645D9E57521251FDFA59D92 /* Pods-80CircusSparks.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -147,30 +308,37 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 80CircusSparks/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Future Circus Sparks";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.mycompany.-0CircusSparks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.opa.f8tc1rsp4ks;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
 		74587EA62F34978E00356770 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 9A100770D836D71C11F4311A /* Pods-80CircusSparks.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -178,25 +346,31 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 80CircusSparks/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Future Circus Sparks";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.mycompany.-0CircusSparks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.opa.f8tc1rsp4ks;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
 		};
